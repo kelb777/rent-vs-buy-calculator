@@ -1,5 +1,7 @@
 # Rent vs. Buy Calculator
 
+*Last updated: 03-11-26*
+
 A Monte Carlo simulation-powered calculator that helps you decide whether it's financially better to rent or buy a home. Enter your local market data and financial parameters, and the app runs 1,000 stochastic simulations to show you the breakeven year, probability distributions, and year-by-year financial comparisons.
 
 ![Screenshot](https://img.shields.io/badge/status-live-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue)
